@@ -1,0 +1,14 @@
+torch
+torchvision
+
+transformers[kernels]
+accelerate
+safetensors
+einops
+
+requests
+beautifulsoup4
+
+diffusers
+pillow
+jupyter
